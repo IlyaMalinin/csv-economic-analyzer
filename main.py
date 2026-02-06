@@ -54,6 +54,9 @@ def draw_a_table(report_data, value, group_by):
 def distribution_action(data, action):
     if action == 'average':
         return calculation_of_average(data)
+    else:
+        print('action не придусмотрен')
+        return None
 
 
 def start():
